@@ -1,1 +1,1 @@
-Link to the video of the demo.
+Link to the Youtube video of the demo.
