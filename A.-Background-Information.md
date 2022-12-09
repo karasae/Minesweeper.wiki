@@ -1,1 +1,1 @@
-Background info
+Background info of the problem of the project and any additional information of the project.
