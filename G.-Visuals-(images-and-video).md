@@ -1,5 +1,5 @@
 [Here is the link to the Youtube demo](https://youtu.be/IaJjMMYCNQM)
-In the video you can see Caroline, who is demonstrating our project, input into the DE2-. 
+In the video you can see Caroline, who is demonstrating our project, inputting into the DE2-1115 board the location and which pixel to be placed on the 9x9 board. The first input was at the location (0,0) with the pixel being the pixel that represents 2, then proceeds. 
 
 ![20221209_135505](https://user-images.githubusercontent.com/120143627/206818264-0bd90f02-4b06-42af-9bd5-7f3ce8b70841.jpg)
 > This image is of the board when you first start the game. It is a 9X9 board that has a blank/unrevealed pixels. 
