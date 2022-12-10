@@ -5,6 +5,10 @@ Our Minesweeper was written primarily in the top level module "minesweeper.v", w
 ***
 This module displays the 9X9 default grid, and then waits for further input from the user. This module edits the grid according to instruction from the user, and displays the updated board before allowing another input. The reset procedure is also handled by this module, setting each element of the board to 0 before displaying again.
 
+##minesweeper.c
+***
+This is not a functional part of our project, it was an exercise to prove this implementation of "Minesweeper" was functional. This C program generates a randomized minesweeper board and guarantees the first reveal is not a mine.
+
 ## ezboard.v
 ***
 This module is onboard RAM that represents the 9X9 game board. Each of the 81 4-bit words represent a element state from the game "Minesweeper": Blank, 1-8, "mine", and "flag". This is achieved by the decimal representation of 0-10 in the previously listed order. e.g. "flag" is represented as 10.
