@@ -1,3 +1,1 @@
-Conclusion of the project
-
-total hours: 45
+With more time we hope to complete an implementation of "Minesweeper". Our project took over 40 hours collectively to get to this stage, between fiddling with multiple VGA modules, proving the implementation in C, and actually implementing it in verilog. We struggled with debugging such a complex FSM, as it would both write to and read from the same instantiated memory. We achieved our final 
