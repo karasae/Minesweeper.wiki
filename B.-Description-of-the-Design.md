@@ -11,7 +11,7 @@ This is not a functional part of our project, it was an exercise to prove this i
 This module is onboard RAM that represents the 9X9 game board. Each of the 81 4-bit words represent an element state from the game "Minesweeper": Blank, 1-8, "mine", and "flag". This is achieved by the decimal representation of 0-10 in the previously listed order. e.g. "flag" is represented as 10.
 
 ## pixel_files
-There are 11 mif files that each hold 81 3-bit RGB values in decimal. Each representing a different element of the game "Minesweeper". For example, with the zero/blank pixel, the border value represented for that color is 7. While the background value represented for that color is 1. Each pixel has our own art/design. 
+There are 11 mif files that each hold 81 3-bit RGB values in decimal. Each representing a different element of the game "Minesweeper", 1-8, flag and a mine. For example, with the zero/blank pixel, the border value represented for that color is 7. While the background value represented for that color is 1. Each pixel has our own art/design. 
 
 ## vga_adapter.v
 ## vga_address_translator.v
