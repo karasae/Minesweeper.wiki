@@ -5,10 +5,17 @@ Our Minesweeper was written primarily in the top level module "minesweeper.v", w
 ***
 This module displays the 9X9 default grid, and then waits for further input from the user. This module edits the grid according to instruction from the user, and displays the updated board before allowing another input. The reset procedure is also handled by this module, setting each element of the board to 0 before displaying again.
 
-## ezboard
+## ezboard.v
 ***
-
+This module is onboard RAM that represents the 9X9 game board. Each of the 81 4-bit words represent a element state from the game "Minesweeper": Blank, 1-8, "mine", and "flag". This is achieved by the decimal representation of 0-10 in the previously listed order. eg "flag" is represented as 10.
 
 ## pixel_files
 ***
 These
+
+##vga_adapter.v
+##vga_address_translator.v
+##vga_controller.v
+##vga_pll.p
+***
+these modules handle the output through the VGA cable to the display
