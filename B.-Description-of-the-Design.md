@@ -7,7 +7,7 @@ This module displays the 9X9 default grid, and then waits for further input from
 
 ## ezboard.v
 ***
-This module is onboard RAM that represents the 9X9 game board. Each of the 81 4-bit words represent a element state from the game "Minesweeper": Blank, 1-8, "mine", and "flag". This is achieved by the decimal representation of 0-10 in the previously listed order. eg "flag" is represented as 10.
+This module is onboard RAM that represents the 9X9 game board. Each of the 81 4-bit words represent a element state from the game "Minesweeper": Blank, 1-8, "mine", and "flag". This is achieved by the decimal representation of 0-10 in the previously listed order. e.g. "flag" is represented as 10.
 
 ## pixel_files
 ***
