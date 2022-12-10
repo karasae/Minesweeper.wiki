@@ -1,4 +1,4 @@
-Here is the link to the Youtube video of the demo: 
+[Here is the link to the Youtube demo](https://youtu.be/IaJjMMYCNQM)
 
 Description of the demo: 
 
