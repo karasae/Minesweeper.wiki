@@ -5,4 +5,4 @@ In the video, Caroline was demonstrating our project.
 > This image is of the board when you first start the game. It is a 9X9 board that has a blank/unrevealed pixels. 
 
 ![20221209_140449](https://user-images.githubusercontent.com/120143627/206818209-1e682647-10e4-4ce8-a1b7-a7ea09e51393.jpg)
-> This image is of the board with all possible pixels, varying from 1-8, flag and a mine. 
+> This image is of the board with all possible pixels, varying from 0-8, flag and a mine with our own pixel art design. There are a total of 11 pixels used in this project to represent the minesweeper elements.
