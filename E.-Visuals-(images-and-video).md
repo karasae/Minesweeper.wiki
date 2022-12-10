@@ -1,2 +1,11 @@
-Link to the Youtube video of the demo.
+Here is the link to the Youtube video of the demo.
+
+Description of the demo: 
+
+![20221209_135505](https://user-images.githubusercontent.com/120143627/206818264-0bd90f02-4b06-42af-9bd5-7f3ce8b70841.jpg)
+> This image is of the board when you first start the game. It is a 9X9 board that has a blank/unrevealed pixels. 
+
+![20221209_140449](https://user-images.githubusercontent.com/120143627/206818209-1e682647-10e4-4ce8-a1b7-a7ea09e51393.jpg)
+> This image is 
+
 
