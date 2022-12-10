@@ -3,4 +3,4 @@ Our Minesweeper was written primarily in the top level module "minesweeper.v", w
 
 minesweeper.v
 ***
-wgfiuwhdsuifghweuih
+This module was intended to hold all of the game logic.
