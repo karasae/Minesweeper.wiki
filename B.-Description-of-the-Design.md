@@ -3,4 +3,5 @@ Our Minesweeper was written primarily in the top level module "minesweeper.v", w
 
 minesweeper.v
 ***
-This module was intended to hold all of the game logic.
+This module displays the 9X9 default grid, and then waits for further input from the user. This module edits the grid according to instruction from the user, and displays the updated board before allowing another input. The reset procedure is also handled by this module, setting each element of the board to 0 before displaying again.
+
